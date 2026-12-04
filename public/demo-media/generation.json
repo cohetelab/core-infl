@@ -1,0 +1,92 @@
+{
+  "date": "2026-11-24",
+  "generator": "built-in image_gen",
+  "purpose": "Original fictional imagery for the core-infl local demo. Not real creator account content.",
+  "processing": "ffmpeg WebP quality 82, width 480px, proportional height; layout reserves image size and uses object-fit: cover.",
+  "assets": [
+    {
+      "file": "skincare.webp",
+      "prompt": "Vertical 3:4 casual smartphone beauty content photo, fictional adult Korean woman age 28 in a bright home bathroom, white cotton blouse, holding a small unbranded cream jar beside cheek, natural unretouched skin, loose dark hair, candid skincare routine, soft window daylight. Close waist-up framing, normal phone camera, realistic everyday social media photography. No text, no logos, no watermark.",
+      "original": "exec-14d2eb8c-6327-4f99-a0c4-9bbc65f81fd8.png",
+      "bytes": 39726,
+      "sha256": "bc77b3e811914f9f0de54af79e96251d7cc2e2b95d9307a9290c3e613a0f512c"
+    },
+    {
+      "file": "makeup.webp",
+      "prompt": "Vertical 3:4 casual smartphone beauty photo, fictional adult East Asian woman age 26 with dark bob hair in a grey knit top, applying rose lipstick with a tiny mirror in a warm bedroom, close head and shoulders, candid natural expression, visible skin texture, lived-in vanity behind, everyday creator post. No text, no logos, no watermark.",
+      "original": "exec-60cf4ffe-8d4a-4e08-b2b2-521c6aaea40d.png",
+      "bytes": 53730,
+      "sha256": "2f83ed5e4efb8b8b518426a7ce0e2aae066623e88061660ed19bbdbb44ba0492"
+    },
+    {
+      "file": "lifestyle.webp",
+      "prompt": "Vertical 3:4 everyday smartphone lifestyle photograph, fictional adult Korean woman age 30 with long dark hair wearing a blue shirt and cream trousers sitting outside a small leafy cafe, iced coffee and canvas bag, relaxed candid full body composition, muted green afternoon light, believable social media post, not a studio fashion advertisement. No text, no logos, no watermark.",
+      "original": "exec-aba66abe-9ae9-44ae-a64c-959735eae94d.png",
+      "bytes": 79620,
+      "sha256": "c5f3e16f660930b08ede2238a24926a7fe61a3b63483b6bc4f9b5193a9de0d8d"
+    },
+    {
+      "file": "serum.webp",
+      "prompt": "Vertical 3:4 handheld smartphone photograph of an everyday beauty routine flat lay, unbranded amber serum bottle, pale cream tube, open cosmetic jar, beige towel and tiny white flowers on sunlit bathroom stone shelf, hand entering lower edge, natural hard window shadows, realistic social media beauty product post. No readable text, logos or watermark.",
+      "original": "exec-2686a95e-55fd-443e-94fc-9ced3a871e19.png",
+      "bytes": 55180,
+      "sha256": "3433f270f886934483b1a3ca4bef373e1c8211c2a6e61b06ef23117832cb66fe"
+    },
+    {
+      "file": "hair.webp",
+      "prompt": "Vertical 3:4 candid smartphone beauty photograph, fictional adult East Asian woman age 29 with medium chestnut wavy hair and white cardigan demonstrating brushing her hair in front of a bright apartment mirror, warm afternoon light, waist-up portrait, realistic casual creator post, skin texture and fine flyaway hairs. No readable text, logos, watermark or camera UI.",
+      "original": "exec-c6a60c69-fdf8-42a2-bd52-64a987d0497f.png",
+      "bytes": 46148,
+      "sha256": "c67db2cd2beb2c2ac99bcb78c936faccc11818ca8d0f3dbf54cc9743c4861182"
+    },
+    {
+      "file": "fitness.webp",
+      "prompt": "Vertical 3:4 natural smartphone lifestyle photograph, fictional adult Korean woman age 28 wearing an olive running top and black athletic leggings, standing by a riverside path after a morning run, one hand holding a water bottle, green trees and river background, candid everyday social media photography, full body with space around head. No text, logos or watermark.",
+      "original": "exec-244863e2-1dd3-4bf2-9792-66e1b21ca97b.png",
+      "bytes": 77374,
+      "sha256": "fc0180a6b41100a1988237e22c2250812c86691e4560035e3c47ba1de645df92"
+    },
+    {
+      "file": "mens.webp",
+      "prompt": "Vertical 3:4 casual smartphone photo of a fictional adult Korean man age 30 in a pale grey T-shirt holding an unbranded white sunscreen tube in a bright minimal apartment, short textured black hair, candid natural portrait, waist-up, realistic everyday skincare creator post, soft window light. No text, logos or watermark.",
+      "original": "exec-dbaa7e80-020b-4473-8ca1-f58fd62e78eb.png",
+      "bytes": 31002,
+      "sha256": "000cdb7fca688952f0105af63c437d23f1785907a371cdb7afdce1f10feab1fa"
+    },
+    {
+      "file": "nails.webp",
+      "prompt": "Vertical 3:4 casual smartphone close-up photograph of an adult woman's hands with subtle rose and cream manicure resting on a cafe table beside a simple clear perfume bottle and glass of water, soft cardigan cuffs, warm afternoon light, detailed realistic skin and nails, casual beauty creator content, no face, no text, logos or watermark.",
+      "original": "exec-75212fe1-3053-46c6-8d47-5e1f23c96fe4.png",
+      "bytes": 49296,
+      "sha256": "7b6442f5c051e710e182e4f4feaefafef4c87d3ce139a8b074cd7ae7358cabfa"
+    },
+    {
+      "file": "sun-care.webp",
+      "prompt": "Vertical 3:4 candid smartphone beauty photograph, fictional adult East Asian woman age 27 with a dark pixie haircut and a simple pale yellow tee holding an unbranded white sunscreen tube beside her face, standing on a sunny apartment balcony with pale green plants. Natural skin texture, waist-up, believable social media creator photo. No text, logos or watermarks.",
+      "original": "exec-ae53ac03-9d4a-4e82-b5fd-a095201e392e.png",
+      "bytes": 39330,
+      "sha256": "f0f909436eda4b5f8221e0fb2c9a4c3c6281556c074c35111c205e42923d8ee3"
+    },
+    {
+      "file": "fashion.webp",
+      "prompt": "Vertical 3:4 everyday smartphone photograph, fictional adult Korean woman age 30 with shoulder-length straight dark hair wearing a charcoal blazer and blue jeans, standing beside a small bookstore on a quiet Seoul street, relaxed candid full body composition, overcast afternoon, casual lifestyle creator content. No readable text, logos or watermark.",
+      "original": "exec-373f1bb5-76d4-4d01-94fc-1bcd5ddb5419.png",
+      "bytes": 68808,
+      "sha256": "a53770ba523186bd863206bf683d811e9053f7e97c7156ebfb2efb0007100521"
+    },
+    {
+      "file": "eye.webp",
+      "prompt": "Vertical 3:4 realistic close-up smartphone beauty photograph, fictional adult East Asian woman age 28 showing subtle eyeliner and warm brown eye makeup with one eye and half of face in frame, hand holding a tiny eyeliner pencil near the cheek, realistic natural skin and lashes, soft daylight, casual beauty tutorial still. No text, logos or watermark.",
+      "original": "exec-81977e4d-8857-4b91-997e-b4c1961fb372.png",
+      "bytes": 37524,
+      "sha256": "139abb417c6b895dc07f615b58edfb1eedc050a0f0bda4828610f2ce502109ff"
+    },
+    {
+      "file": "mens-outdoor.webp",
+      "prompt": "Vertical 3:4 candid smartphone photograph, fictional adult Korean man age 29 with short dark hair wearing a cream linen overshirt standing outside a leafy urban cafe in afternoon sunlight, one hand holding a simple unbranded clear fragrance bottle, relaxed waist-up casual grooming creator post. Realistic natural texture. No text, logos or watermark.",
+      "original": "exec-fcf6b76a-bd7e-41e0-988a-c834552473bb.png",
+      "bytes": 63884,
+      "sha256": "7469571b9823f53d7959884bb182d7ab37b82c0d3364bb943f08dcf59e79606b"
+    }
+  ]
+}
